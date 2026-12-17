@@ -1,0 +1,21 @@
+body{
+    background-color:#caf0f8 ;
+    font-family: "Bitcount Ink", system-ui;
+    text-align: center;
+}
+h1{
+    color:#03045e;
+    font-family: "Bitcount Ink", system-ui;
+    text-align: center;
+}
+input{
+    color:#1e6091;
+    background-color: #f49cbb;
+    font-family: "Bitcount Ink", system-ui;
+}
+textarea{
+    color:#1e6091;
+    background-color:#f49cbb ;
+    font-family: "Bitcount Ink", system-ui; 
+    
+}

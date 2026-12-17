@@ -1,0 +1,15 @@
+.box {
+    width: 70px;
+    height: 2px;
+    background-color: #5222ef;
+    border-radius: 8px;
+    opacity: 0.5;
+      
+    }
+
+.main { 
+   
+    display: flex;
+    justify-content: center;
+    
+}

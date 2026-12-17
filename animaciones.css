@@ -1,0 +1,14 @@
+
+
+.box {
+    width: 100px;
+    height: 60px;
+    background-color: blue;
+    border-radius: 8px;
+    opacity: 0.1;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+}
